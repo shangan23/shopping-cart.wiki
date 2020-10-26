@@ -25,12 +25,27 @@
 * `routerLink`- (.html) Link Binding. `[routerLink]="['/products',id]"` (if dynamic params); routerLink="/cart" (if static)
 
 ***
-### Directives
-* `ngIf` - (.html) if loop directives
-* `ngFor` - (.html) for loop directives `(let i in [1,2,3,4])`
-
+### Directives (.html)
+* `ngIf` -  if loop directives
+* `ngFor` - for loop directives `(let i in [1,2,3,4])`
+* Template Driven Forms
+>* `ngForm` - imported from `FormsModule`, used in template driven forms
+>* `ngSubmit`- to submit the form
+>* `ngModel` - To bind the form fields, for two way property binding use `[(ngModel)]`
+* `ngClass` - Dynamic class binding based on literals
+*** 
+### Form Properties
+* valid
+* invalid
+* touched
+* untouched
+* dirty
+* pristine
 ***
 ### Pipes
 * `currency` - (.html) pipe used for displaying the currency by code `{23 | currency:'INR'}` outputs `₹23`
 * `number` - (.html) pipe used for displaying the integer with two decimals `{23.3435 | number}` outputs `₹23.34`
-
+***
+### Modules
+* FormsModule - Template driven form module
+* HttpClientModule - for HTTP request
