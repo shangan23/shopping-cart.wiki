@@ -53,6 +53,7 @@
 ### Pipes
 * `currency` - (.html) pipe used for displaying the currency by code `{23 | currency:'INR'}` outputs `₹23`
 * `number` - (.html) pipe used for displaying the integer with two decimals `{23.3435 | number}` outputs `₹23.34`
+* `json` - (.html) pipe used to display json/js object
 ***
 ### Modules
 * FormsModule - Template-driven form module
