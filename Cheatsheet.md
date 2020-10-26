@@ -28,19 +28,19 @@
 ### Directives (.html)
 * `ngIf` -  if loop directives
 * `ngFor` - for loop directives `(let i in [1,2,3,4])`
-* Template Driven Forms
->* `ngForm` - imported from `FormsModule`, used in template driven forms
->* `ngSubmit`- to submit the form
->* `ngModel` - To bind the form fields, for two way property binding use `[(ngModel)]`
-* `ngClass` - Dynamic class binding based on literals
+* Template Driven Forms (FormsModule)
+1. `ngForm` - imported from `FormsModule`, used in template driven forms
+1. `ngSubmit`- to submit the form
+1. `ngModel` - To bind the form fields, for two way property binding use `[(ngModel)]` e.g `#<fieldName>="ngModel"` - for using form field properties; `[(ngModel)]="<fieldName>"`
+* `ngClass` - Dynamic class binding based on literals e.g `[ngClass]="{ 'is-invalid': password.touched && password.invalid }"`
 *** 
-### Form Properties
-* valid
-* invalid
-* touched
-* untouched
-* dirty
-* pristine
+### Form Field Properties
+* `valid`: when `required` attribute is set, the valid will be false if the user did not enter the value.
+* `invalid`: when `required` attribute is set, the invalid will be true if the user did not enter the value.
+* `touched`: will be false until the user touches the field and moves to other (onblur)
+* `untouched`: will be true until the user touches the field and moves to other (onblur)
+* `dirty`: will be true if the user types once and resets to false on form reload. 
+* `pristine`: will be true if the user types once and resets to false on form reload.
 ***
 ### Pipes
 * `currency` - (.html) pipe used for displaying the currency by code `{23 | currency:'INR'}` outputs `₹23`
