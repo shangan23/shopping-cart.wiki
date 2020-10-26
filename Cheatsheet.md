@@ -21,16 +21,17 @@
 * `[attribute]` - (.html) property binding; 
 * `{{expression}}` - (.html) interpolation
 * `[attribute]` = "expression"  - (.html) One way binding
-* `(event) = "statement"` - (.html) Event Binding; `statement` is a function; `event` is like click,change..etc
 * `routerLink`- (.html) Link Binding. `[routerLink]="['/products',id]"` (if dynamic params); routerLink="/cart" (if static)
-
+***
+### Events
+* `ngSubmit`- to submit the form `(ngSubmit)="login()"`
+* `click` - to click on the field `(click)="login()"`
 ***
 ### Directives (.html)
 * `ngIf` -  if loop directives
 * `ngFor` - for loop directives `(let i in [1,2,3,4])`
 * Template Driven Forms (FormsModule)
-1. `ngForm` - imported from `FormsModule`, used in template driven forms
-1. `ngSubmit`- to submit the form
+1. `ngForm` - imported from `FormsModule`, used in template-driven forms
 1. `ngModel` - To bind the form fields, for two way property binding use `[(ngModel)]` e.g `#<fieldName>="ngModel"` - for using form field properties; `[(ngModel)]="<fieldName>"`
 * `ngClass` - Dynamic class binding based on literals e.g `[ngClass]="{ 'is-invalid': password.touched && password.invalid }"`
 *** 
