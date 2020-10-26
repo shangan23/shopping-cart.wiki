@@ -41,6 +41,7 @@
 * **Model/Reactive Forms (FormsModule)**
 * formControl - two way property binding; `[formControl]="name"`
 * formControl<key> - two way property binding; `[formControlName]`
+* fromGroup - creating model form `[formGroup]="registerForm"`
 *** 
 ### Form Field Properties
 * `valid`: when `required` attribute is set, the valid will be false if the user did not enter the value.
