@@ -60,3 +60,33 @@
 * FormsModule - Template-driven form module
 * ReactiveFormsModule - Model-driven or reactive form; **Methods** : `hasError()`, `get()`, `setErrors()`
 * HttpClientModule - for HTTP request
+## ngRx Store
+* npm install @ngrx/store
+* App.module -> 'StoreModule'; StoreModule.forRoot({login:loginReducer})
+* Actions -> 
+```js
+import {Action} from '@ngrx/store';
+export const LOGIN = "[Login] login":
+export class Login extends Action{
+ readonly type=LOGIN;
+}
+export type All = Login;
+```
+* Reducer ->
+```js
+import {Action} from '@ngrx/store';
+export function loginReducer(state string="", action:Action){
+switch(action.type){
+   case LOGIN:
+      return state="login"
+}
+}
+```
+* Component
+```js
+import {Store} from '@ngrx/store';
+interface AppState{
+post:Post
+}
+
+```
