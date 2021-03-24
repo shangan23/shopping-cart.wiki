@@ -1,6 +1,6 @@
 JS is single-threaded. Service workers run on another single-thread sometime called a proxy layer for network call.
 
-`ng add @angular/pwa`
+`ng add @angular/pwa` or `ng new app-name --service-worker`
  - manifest.json : Has icons, name, short_name, ...
  - ngsw-config.json
 
